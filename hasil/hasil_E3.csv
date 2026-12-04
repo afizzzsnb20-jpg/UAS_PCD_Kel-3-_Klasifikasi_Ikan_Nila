@@ -1,0 +1,5 @@
+Model,CV Sebelum (33 Fitur),CV Sesudah (Top-10 ANOVA),Test F1 Sebelum,Test F1 Sesudah,Selisih CV
+kNN,0.9812 ± 0.0230,0.9875 ± 0.0117,0.9875,0.9875,0.0063
+SVM,0.9812 ± 0.0182,0.9812 ± 0.0117,1.0,1.0,-0.0
+Naive Bayes,0.7992 ± 0.0359,0.7963 ± 0.0398,0.825,0.8375,-0.0029
+Decision Tree,0.9437 ± 0.0212,0.9500 ± 0.0250,0.9246,0.975,0.0063

@@ -1,0 +1,17 @@
+Kelompok Fitur,Model,CV F1-Macro (Mean ± Std),Test Akurasi,Test F1 (Macro)
+Warna (18),kNN,0.9875 ± 0.0117,0.9875,0.9875
+Warna (18),SVM,0.9812 ± 0.0117,1.0,1.0
+Warna (18),Naive Bayes,0.7521 ± 0.0173,0.7375,0.7355
+Warna (18),Decision Tree,0.9437 ± 0.0159,0.975,0.975
+Bentuk (9),kNN,0.9186 ± 0.0207,0.9375,0.9375
+Bentuk (9),SVM,0.8679 ± 0.0405,0.925,0.925
+Bentuk (9),Naive Bayes,0.6953 ± 0.0371,0.7375,0.7365
+Bentuk (9),Decision Tree,0.8686 ± 0.0438,0.825,0.825
+Tekstur (6),kNN,0.9312 ± 0.0273,0.925,0.9246
+Tekstur (6),SVM,0.9280 ± 0.0403,0.85,0.8499
+Tekstur (6),Naive Bayes,0.7884 ± 0.0396,0.8375,0.8354
+Tekstur (6),Decision Tree,0.8872 ± 0.0232,0.8625,0.8625
+Gabungan (33),kNN,0.9812 ± 0.0230,0.9875,0.9875
+Gabungan (33),SVM,0.9812 ± 0.0182,1.0,1.0
+Gabungan (33),Naive Bayes,0.7992 ± 0.0359,0.825,0.825
+Gabungan (33),Decision Tree,0.9437 ± 0.0212,0.925,0.9246

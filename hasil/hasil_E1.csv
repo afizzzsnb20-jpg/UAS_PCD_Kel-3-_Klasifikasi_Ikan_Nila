@@ -1,0 +1,9 @@
+Model,Kondisi,CV F1-Macro (Mean ± Std),Test Akurasi,Test Presisi (Macro),Test Recall (Macro),Test F1 (Macro)
+kNN,Default,0.9624 ± 0.0323,0.9875,0.9878,0.9875,0.9875
+kNN,"Tuned {'clf__n_neighbors': 3, 'clf__weights': 'distance'}",0.9812 ± 0.0230,0.9875,0.9878,0.9875,0.9875
+SVM,Default,0.9625 ± 0.0254,0.975,0.9762,0.975,0.975
+SVM,"Tuned {'clf__C': 10, 'clf__kernel': 'rbf'}",0.9812 ± 0.0182,1.0,1.0,1.0,1.0
+Naive Bayes,Default,0.7992 ± 0.0359,0.825,0.825,0.825,0.825
+Naive Bayes,Tuned {'clf__var_smoothing': 1e-09},0.7992 ± 0.0359,0.825,0.825,0.825,0.825
+Decision Tree,Default,0.9437 ± 0.0212,0.925,0.9348,0.925,0.9246
+Decision Tree,"Tuned {'clf__criterion': 'gini', 'clf__max_depth': 10}",0.9437 ± 0.0212,0.925,0.9348,0.925,0.9246
