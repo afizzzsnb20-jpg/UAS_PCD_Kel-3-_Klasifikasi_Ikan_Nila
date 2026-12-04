@@ -24,7 +24,7 @@ Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar — 2
 * **Sumber Data Publik:** [Tilapia Fish Fresh and Non-Fresh Species — Kaggle](https://www.kaggle.com/datasets/haripriyasanga/tilapia-fish-fresh-and-non-fresh-species)
 * **Lisensi:** [CC BY-NC-SA 4.0]
 * **Sitasi Dataset:** H. Sanga, "Tilapia Fish Fresh and Non-Fresh Species," Kaggle, 2023. Tersedia: https://www.kaggle.com/datasets/haripriyasanga/tilapia-fish-fresh-and-non-fresh-species
-* **Arsip Dataset Final (400 Citra):** (https://drive.google.com/drive/folders/1XFrVOfSh0vewt4isxOq_HAC8iyoQzIKg?usp=drive_link)
+* **Arsip Dataset Final (400 Citra):** [ Google Drive - Dataset Final (400 Citra)](https://drive.google.com/drive/folders/1XFrVOfSh0vewt4isxOq_HAC8iyoQzIKg?usp=drive_link)
 * **Jumlah Citra Final (`SEED = 50`):** 400 citra bersih seimbang (hasil pembersihan 110 berkas duplikat MD5 dan 0 citra rusak dari total 5.719 citra mentah):
   * **Fresh:** 200 citra (100 *Eyes*, 100 *Gills*)
   * **NonFresh:** 200 citra (100 *Eyes*, 100 *Gills*)
