@@ -36,7 +36,7 @@ Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar — 2
 ```text
 ├── README.md
 ├── notebook/
-│   └── UAS_PCD_Kel3_Notebook.ipynb
+│   └── UAS_PCD_Kel<3>_Notebook.ipynb
 ├── data/
 │   └── metadata.csv
 ├── hasil/
