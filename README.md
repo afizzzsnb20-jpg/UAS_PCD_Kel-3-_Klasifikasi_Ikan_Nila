@@ -2,7 +2,7 @@
 # Klasifikasi Kesegaran Ikan Nila (*Oreochromis niloticus*) Berbasis Citra Mata dan Insang
 
 Repositori Proyek Tugas Akhir (UAS) Mata Kuliah Pengolahan Citra Digital  
-Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar — 2026  
+Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar  2026  
 **Dosen Pengampu:** Rivansyah Suhendra, S.Kom., M.T.
 
 ---
