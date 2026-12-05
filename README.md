@@ -40,12 +40,17 @@ Program Studi Teknologi Informasi, Fakultas Teknik, Universitas Teuku Umar — 2
 ├── data/
 │   └── metadata.csv
 ├── hasil/
+│   ├── eksplorasi_fscore.png
+│   ├── eksplorasi_korelasi.png
+│   ├── eksplorasi_scatter.png
 │   ├── fitur.csv
 │   ├── hasil_E1.csv
 │   ├── hasil_E2.csv
+│   ├── hasil_E2_kelompok_fitur.png
 │   ├── hasil_E3.csv
-│   ├── log_eksperimen.csv
-│   └── *.png
+│   ├── hasil_E4_analisis_kesalahan.png
+│   ├── hasil_E4_confusion_matrix.png
+│   └── hasil_segmentasi_contoh.png
 └── artikel/
     ├── UAS_PCD_Kel3_Artikel.docx
     └── UAS_PCD_Kel3_Artikel.pdf
